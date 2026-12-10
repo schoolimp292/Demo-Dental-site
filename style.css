@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+:root{--ink:#14362E;--mid:#3F7A68;--acc:#F2A65A;--bg:#EEF4F0;--soft:#D7E8DF;--txt:#3F5F55}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'DM Sans',sans-serif}
+h1,h2,h3,.brand{font-family:'Bricolage Grotesque',sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-top:24px;padding-bottom:24px}
+.brand{font-size:24px;font-weight:700;text-decoration:none}
+nav{display:flex;gap:28px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--acc);color:var(--ink);padding:15px 28px;border-radius:999px;font:inherit;font-weight:500;text-decoration:none;border:0;cursor:pointer}
+.btn.dark{background:var(--ink);color:#fff}.btn.line{background:none;border:2px solid var(--ink)}
+section{padding:72px 0}
+h1{font-size:clamp(44px,7vw,76px)}h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
+.lead{font-size:20px;color:var(--txt);max-width:520px;margin:20px 0 32px}
+.row{display:flex;gap:16px;flex-wrap:wrap}
+.hero{padding-top:32px}.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.arch{height:460px;border-radius:230px 230px 28px 28px;background:var(--mid);position:relative;overflow:hidden}
+.arch .sun{position:absolute;top:56px;right:56px;width:120px;height:120px;border-radius:50%;background:var(--acc)}
+.arch svg{position:absolute;left:50%;top:50%;width:280px;height:280px;transform:translate(-50%,-38%)}
+.grid{display:grid;gap:24px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border-radius:24px;padding:28px}.card h3{font-size:22px;margin-bottom:10px}.card p{margin:0;color:var(--txt)}
+.price-tag{display:block;margin-top:14px;font-weight:500;color:var(--ink)}
+.dark-band{background:var(--ink);color:#fff}.dark-band p{color:var(--soft);margin:8px 0 0}
+.n{font:700 56px 'Bricolage Grotesque',sans-serif;color:var(--acc);line-height:1}.step h3{font-size:20px;margin-top:8px}
+.band{background:var(--soft)}
+.apricot{background:var(--acc);padding:56px 0}.apricot .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}.apricot h2{margin-bottom:8px}.apricot p{margin:0;font-size:19px;max-width:560px}
+details{padding:20px 0;border-bottom:1px solid #B9CFC4}summary{font-weight:500;font-size:19px;cursor:pointer}details p{color:var(--txt);margin:10px 0 0;max-width:720px}
+.two{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.avatar{width:88px;height:88px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 28px 'Bricolage Grotesque',sans-serif;margin-bottom:16px}
+.role{color:var(--mid);margin:2px 0 10px!important}
+.list{background:#fff;border-radius:24px;padding:8px 28px}.price{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--soft)}.price:last-child{border:0}
+form label{display:block;font-weight:500;margin:0 0 6px}
+form input,form select,form textarea{width:100%;padding:15px;border:1px solid #B9CFC4;border-radius:14px;font:inherit;background:#fff;margin-bottom:20px}
+.next{background:var(--ink);color:#fff;border-radius:28px;padding:40px}.next h2{font-size:28px;margin-bottom:16px}.next p{color:var(--soft)}.next .phone{font:700 32px 'Bricolage Grotesque',sans-serif;color:var(--acc)}
+.info{background:#fff;border-radius:28px;padding:40px}.info h2{margin-bottom:16px}
+.map{background:var(--mid);border-radius:28px;min-height:380px;position:relative;overflow:hidden}.map svg{position:absolute;inset:0;width:100%;height:100%}
+.center{text-align:center}
+footer{background:var(--ink);color:var(--soft);padding:48px 0}footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer strong{color:#fff;font:700 22px 'Bricolage Grotesque',sans-serif}
+@media(max-width:860px){.hero .wrap,.two,.g3,.g4{grid-template-columns:1fr}.arch{height:360px}section{padding:56px 0}}
