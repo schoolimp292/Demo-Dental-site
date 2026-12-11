@@ -15,7 +15,7 @@ h1{font-size:clamp(44px,7vw,76px)}h2{font-size:clamp(30px,4vw,44px);margin-botto
 .lead{font-size:20px;color:var(--txt);max-width:520px;margin:20px 0 32px}
 .row{display:flex;gap:16px;flex-wrap:wrap}
 .hero{padding-top:32px}.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.arch{height:460px;border-radius:230px 230px 28px 28px;background:var(--mid);position:relative;overflow:hidden}
+.arch{aspect-ratio:872/1176;width:100%;max-width:440px;justify-self:end;border-radius:28px;background:var(--mid);position:relative;overflow:hidden}
 .arch .sun{position:absolute;top:56px;right:56px;width:120px;height:120px;border-radius:50%;background:var(--acc)}
 .arch svg{position:absolute;left:50%;top:50%;width:280px;height:280px;transform:translate(-50%,-38%)}
 .grid{display:grid;gap:24px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
@@ -37,8 +37,8 @@ form input,form select,form textarea{width:100%;padding:15px;border:1px solid #B
 .map{background:var(--mid);border-radius:28px;min-height:380px;position:relative;overflow:hidden}.map svg{position:absolute;inset:0;width:100%;height:100%}
 .center{text-align:center}
 footer{background:var(--ink);color:var(--soft);padding:48px 0}footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer strong{color:#fff;font:700 22px 'Bricolage Grotesque',sans-serif}
-@media(max-width:860px){.hero .wrap,.two,.g3,.g4{grid-template-columns:1fr}.arch{height:360px}section{padding:56px 0}}
+@media(max-width:860px){.hero .wrap,.two,.g3,.g4{grid-template-columns:1fr}.arch{justify-self:center}section{padding:56px 0}}
 
 .arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;margin-bottom:16px}
-.banner{display:block;width:100%;height:360px;object-fit:cover;object-position:center 40%;border-radius:28px}
+.photo{display:block;width:100%;height:340px;object-fit:contain;background:var(--soft);border-radius:18px;margin-bottom:16px}
+.banner{display:block;width:100%;height:380px;object-fit:contain;background:var(--soft);border-radius:28px}
